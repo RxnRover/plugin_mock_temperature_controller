@@ -1,4 +1,4 @@
-# Mock Pump Plugin
+# Mock Temperature Plugin
 
 This plugin simulates basic control over a liquid pump, including flow rate 
 control, start and stop commands, and pressure monitoring. The plugin keeps 
